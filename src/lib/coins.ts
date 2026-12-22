@@ -6,7 +6,7 @@ import type { CoinEntry, CoinReason } from '../types'
 
 export const COIN_REWARDS = {
   pinyin: 10,
-  review: 5,
+  review: 10,
   reading: 50,
 } as const
 
