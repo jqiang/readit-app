@@ -114,13 +114,13 @@ describe('awardEntry — pinyin/review', () => {
     expect(existing.amount).toBe(10)
   })
 
-  it('always mints a fresh entry for review, amount 5', () => {
+  it('always mints a fresh entry for review, amount 10', () => {
     const existing = awardEntry([], 'review', { now })!
     const again = awardEntry([existing], 'review', { now })
     expect(again).not.toBeNull()
     expect(again?.id).not.toBe(existing.id)
-    expect(again?.amount).toBe(5)
-    expect(existing.amount).toBe(5)
+    expect(again?.amount).toBe(10)
+    expect(existing.amount).toBe(10)
   })
 })
 
